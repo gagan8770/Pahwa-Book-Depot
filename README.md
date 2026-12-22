@@ -1,6 +1,6 @@
-&#x20;\<p align="center">
-&#x20; \<img src="screenshots/github-banner.png" width="100%" alt="Pahwa Book Depot">
-\</p>
+ <p align="center">
+  <img src="public/screenshots/github-banner.png" width="100%" alt="Pahwa Book Depot">
+</p>
 
 # Pahwa Book Depot
 
@@ -56,16 +56,14 @@ Start the development server:
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
-
 ## Project Structure
 
 ```text
 pahwa-book-depot/
 ├── public/
-│   └── images/
-├── screenshots/
-│   └── github-banner.png
+│   ├── images/
+│   └── screenshots/
+│       └── github-banner.png
 ├── src/
 │   ├── App.jsx
 │   ├── App.css
@@ -93,8 +91,10 @@ The legacy was continued by his son, Mr. Jitender Pahwa. Today, the third genera
 For product enquiries and business-related questions:
 
 - **Phone:** +91 9896240448
-- **WhatsApp:** [https://wa.me/919896240448](https://wa.me/919896240448)
+- **WhatsApp:** [Chat with us](https://wa.me/919896240448)
 
 ---
 
-\<p align="center">   Made with ❤️ for Pahwa Book Depot \</p>
+<p align="center">
+  Made with ❤️ for Pahwa Book Depot
+</p>
