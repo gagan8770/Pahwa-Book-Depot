@@ -2,8 +2,8 @@
   <img src="public/screenshots/github-banner.png" width="100%" alt="Pahwa Book Depot">
 </p>
 <p align="center">
-  <a href="YOUR_VERCEL_LIVE_URL">
-    <strong>https://pahwa-book-depot.vercel.app/</strong>
+  <a href="https://pahwa-book-depot.vercel.app/">
+    <strong>Pahwa Book Depot</strong>
   </a>
 </p>
 # Pahwa Book Depot
