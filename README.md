@@ -1,16 +1,100 @@
-# React + Vite
+&#x20;\<p align="center">
+&#x20; \<img src="screenshots/github-banner.png" width="100%" alt="Pahwa Book Depot">
+\</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Pahwa Book Depot
 
-Currently, two official plugins are available:
+**Everything You Need. All in One Place.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A modern, responsive website for **Pahwa Book Depot**, a family-run stationery and printing business established in 1956 in Buria, Yamunanagar, Haryana.
 
-## React Compiler
+Built using React, Vite and CSS, the website showcases products, services, trusted brands and the family's business legacy.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Responsive design for desktop, tablet and mobile.
+- Animated sections and interactive user interface.
+- Product collections with WhatsApp enquiry integration.
+- Trusted stationery brands showcase.
+- Services section for photocopying, printing, spiral binding and lamination.
+- Our Story section highlighting the business legacy since 1956.
+- Google Maps integration for location.
+- Floating WhatsApp contact button.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- CSS3
+- Lucide React Icons
+- React Router DOM
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gagan8770/Pahwa-Book-Depot.git
+```
+
+Navigate to the project:
+
+```bash
+cd Pahwa-Book-Depot
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+pahwa-book-depot/
+├── public/
+│   └── images/
+├── screenshots/
+│   └── github-banner.png
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## About Pahwa Book Depot
+
+Established in **1956**, Pahwa Book Depot began with Om Parkash Pahwa, who started the business after helping his father in their family grocery store.
+
+The legacy was continued by his son, Mr. Jitender Pahwa. Today, the third generation is also contributing to the family business.
+
+## Business Information
+
+- **Business:** Pahwa Book Depot
+- **Location:** Main Bazaar, Buria, Yamunanagar, Haryana, India
+- **Established:** 1956
+- **Contact:** 9896240448
+
+## Contact
+
+For product enquiries and business-related questions:
+
+- **Phone:** +91 9896240448
+- **WhatsApp:** [https://wa.me/919896240448](https://wa.me/919896240448)
+
+---
+
+\<p align="center">   Made with ❤️ for Pahwa Book Depot \</p>
